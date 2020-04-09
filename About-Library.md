@@ -1,0 +1,2 @@
+This library need for automation configuring many structures by the anything sources.
+Currently, this library support only: hocon, default, environment. Next step - implement json source and yaml. After that we will increse functional by inspection inside tags, middleware function for validation and cross preparing
